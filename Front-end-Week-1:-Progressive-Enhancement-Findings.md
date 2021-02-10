@@ -1,0 +1,22 @@
+# Progressive Enhancement
+
+### Wat is het?
+
+Kort door de bocht is Progressive Enhancement principe binnen webontwikkeling dat er voor zorgt dat websites en webapplicaties die technologieën gebruiken die gezien worden als "modern", toch zullen werken in browsers waarin deze functies niet worden ondersteund.
+
+### Hoe werkt het?
+
+Als eerste wordt er een basisversie van de website of webapplicatie gemaakt die toegankelijk is voor bezoekers met verouderde webbrowsers en functiebeperkingen en natuurlijk de rest, oftewel deze versie is toegankelijk voor iedereen. Extra functionaliteit die de UX en de werking van de UI verrijkt wordt toegevoegd als laag bovenop de basisversie. 
+
+Informatie en basisfunctionaliteit dient beschikbaar te zijn in alle browsers en de hoeveelheid broncode wordt beperkt gehouden en semantisch opgesteld. Verbetering en verrijking van de layout en werking gebeurt met externe stylesheets en JavaScripts, op zo’n manier dat dit een goede werking van het basisproduct niet in de weg kan staan. 
+
+Door het gebruik van 'gewone' HTML code zijn websites die gebruik maken van progressive enhancement beter geoptimaliseerd voor zoekmachines. 
+Door het gebruik van de basisversie verbeterd de toegankelijkheid en is de website over het algemeen gebruiksvriendelijk.
+
+----
+
+Het tegenovergestelde van Progressive enhancement is graceful degradation. Graceful degradation gaat er vanuit dat gebruikers voor een goed werkende website hun software maar moeten updaten. Iets dat niet altijd mogelijk is. Bij progressive enhancement is een volledig product voor alle gebruikers juist het vertrekpunt.
+
+## Bronnen
+
+[Online Marketing Agency](https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/) 
