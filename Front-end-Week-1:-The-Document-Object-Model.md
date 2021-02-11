@@ -14,3 +14,10 @@ Binnen de HTML code bestaan heel veel verschillende tags zoals bijvoorbeeld h1 t
 De datastructuur wordt ook wel een tree genoemd. 
 
 ![DOM visualized](https://eloquentjavascript.net/img/html-tree.svg)
+
+
+De leaves zijn tekstknooppunten en de pijlen geven de parent-childs tussen knooppunten aan.
+
+### The standard
+
+DOM is niet alleen gemaakt voor één specifieke taal, maar voor meerdere talen. Zo bestaat het niet alleen voor HTML maar ook voor XML wat een generieke data format is met soortgelijke HTML-code.
