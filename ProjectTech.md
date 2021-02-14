@@ -39,5 +39,9 @@ De code die ik verkreeg van de tutorial opdracht: **VGltbWhhcnQK**
 
 Mijn concept is een app voor gamers die dezelfde interesse hebben in een specifieke game (Warzone) om zo later samen te kunnen spelen. De app connect met het spel om de gegevens te verkrijgen van de spelers. Deze gegevens worden gebruikte om mogelijke "Matches" te krijgen. Er worden geen persoonlijke gegevens geplaatst in de app, de foto die erbij voorbijkomt is hun favorieten character in-game. Hierbij wordt hun k/d, avg score per game en wins getoond. Op basis hiervan kunnen mensen elkaar liken of niet liken om, wanneer ze een match zijn, samen te kunnen spelen.
 
-![Inlog scherm schets](https://github.com/Timmhart/Tech3bv2/blob/main/images/inlog.png)
+![Inlog scherm schets](https://github.com/Timmhart/Tech3bv2/blob/main/images/inlog.png) 
+![Home](https://github.com/Timmhart/Tech3bv2/blob/main/images/home.png)
+![liked](https://github.com/Timmhart/Tech3bv2/blob/main/images/liked.png)
+![eliminated](https://github.com/Timmhart/Tech3bv2/blob/main/images/eliminated.png)
+![Squad up](https://github.com/Timmhart/Tech3bv2/blob/main/images/squad.png)
 
