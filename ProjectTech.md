@@ -2,6 +2,14 @@
 
 ## Week1
 
+### Theorie & Terminal
+
+Ik had eerder dit jaar met Blok web gedeeltelijk gewerkt met Github, dus ik wist bijvoorbeeld hoe de readme werkt en uploaden naar github. Ik had nog niet eerder met Git gewerkt en de Terminal. 
+De tutorial van de terminal was een leuke quiz en ik heb zelf wat research gedaan naar de commands en de bijbehorende theorie doorgenomen. Het ging in het begin nog vrij stroef maar ik krijg de commands nu wel in mn hoofd ( de basiscommands dan ).
+
+De code die ik verkreeg van de tutorial opdracht: **VGltbWhhcnQK**
+
+
 ### Job stories
 
 * Wanneer ik de app voor het eerst open, wil ik een account aan kunnen maken, zodat ik de app kan gebruiken.
@@ -15,13 +23,19 @@
 * Wanneer ik ingelogd ben, wil ik mijn profiel kunnen instellen, zodat anderen mijn interesses kunnen zien.
 
 
-**Gekozen job story:** Wanneer ik ingelogd ben, wil ik mijn profiel kunnen instellen, zodat anderen mijn interesses kunnen zien.
+**Gekozen job story:** Wanneer ik een persoon vind die ik interessant vind, wil ik de persoon kunnen liken, zodat ik een match kan vinden.
 
 ### Requirement list
 
 * stappenplan
-* Leeftijd opgeven
-* 1 action per screen
+* Liken
+* "ignoren" (niet liken)
 * De gebruiker moet alle stappen voltooien
-* op zoek naar.. invullen
+* Favorieten
+* Plek hebben waar de matches staan om te chatten
 * interface moet aantrekkelijk zijn voor de gebruiker
+
+## Concept
+
+
+
