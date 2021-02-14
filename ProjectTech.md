@@ -37,5 +37,5 @@ De code die ik verkreeg van de tutorial opdracht: **VGltbWhhcnQK**
 
 ## Concept
 
-
+Mijn concept is een app voor gamers die dezelfde interesse hebben in een specifieke game (Warzone) om zo later samen te kunnen spelen. De app connect met het spel om de gegevens te verkrijgen van de spelers. Deze gegevens worden gebruikte om mogelijke "Matches" te krijgen. 
 
