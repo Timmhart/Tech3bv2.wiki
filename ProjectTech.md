@@ -45,3 +45,34 @@ Mijn concept is een app voor gamers die dezelfde interesse hebben in een specifi
 ![eliminated](https://github.com/Timmhart/Tech3bv2/blob/main/images/eliminated.png)
 ![Squad up](https://github.com/Timmhart/Tech3bv2/blob/main/images/squad.png)
 
+
+## Week2
+
+## Week3
+
+### Local
+
+Ik gebruikte om te coderen voorheen altijd Atom, puur omdat ik hier aan gewend ben geraakt en het een fijne editor vond. Tot ik met blok Tech begon en Sonja aanraadde om VSCode te gebruiken, ik heb dit toen geïnstalleerd en hiermee gaan spelen. In het begin was het erg wennen, maar ben erachter gekomen dat dit veel fijner en efficiënter werkt.
+Ik heb dmv de bron https://code.visualstudio.com/docs/getstarted/settings gekeken naar de settings van VSCode, maar dit werd mij nog niet heel duidelijk wat alles doet en kan. De settings heb ik nu nog standaard gehouden. Ik hou van een donkere interface dus ik heb de darkmode aan staan. Qua extensions moet ik nog meer onderzoek naar doen om uit te vogelen welke handig kunnen zijn. Ik denk dat dit door de jaren heen vanzelf zich uitbreidt. 
+
+### Linting
+
+Toen ik nog Atom gebruikte had ik een package geïnstalleerd van Atom zelf die dit eigenlijk voor mij deed: "Atom Beautify". Hartstikke handig programma. Nou heb ik gemerkt nu ik VSCode gebruik dat dit niet geïnstalleerd staat en ik wist eigenlijk niet zonder research waar ik zoiets kon vinden. 
+Gelukkig bestaat de, soms wat vervelende, man van Coding train die althans wel hele goeie tutorials heeft. 
+Voor mijn project heb ik het npm package eslint geïnstalleerd op de volgende manier:
+`$ npm install eslint --save-dev`
+Op deze manier installeer ik dit pakket binnen mijn project en wordt dit pakket gebruikt totdat ik ermee klaar ben. Eslint wordt dan niet "mee verzonden". Vergelijkbaar als Nodemon. Beiden zijn devDependencies.
+Verder om eslint p5js goed te keuren heb ik de package gedownload om mijn eslint te extenden. Hiervoor gebruikte ik:
+`$ npm install --save-dev eslint-config-p5js`
+En bij het bestand wat eslint heeft aangemaakt moest ik bij extends de volgende code toevoegen:
+`{
+    "extends": [
+        "p5js"
+        "p5js/sound"
+    ]
+}`
+Hierdoor herkent eslint p5js code.
+Als formatter heb ik js.beautify geinstalleerd binnen VSCode. Om beautify te gebruiken binnen VSCode kan ik de shortcut Shift + Option + F gebruiken.
+
+
+
