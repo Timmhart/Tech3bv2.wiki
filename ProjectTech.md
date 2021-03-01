@@ -60,13 +60,16 @@ Ik heb dmv de bron https://code.visualstudio.com/docs/getstarted/settings gekeke
 Toen ik nog Atom gebruikte had ik een package geïnstalleerd van Atom zelf die dit eigenlijk voor mij deed: "Atom Beautify". Hartstikke handig programma. Nou heb ik gemerkt nu ik VSCode gebruik dat dit niet geïnstalleerd staat en ik wist eigenlijk niet zonder research waar ik zoiets kon vinden. 
 Gelukkig bestaat de, soms wat vervelende, man van Coding train die althans wel hele goeie tutorials heeft. 
 Voor mijn project heb ik het npm package eslint geïnstalleerd op de volgende manier:
+
 `$ npm install eslint --save-dev`
 
 Op deze manier installeer ik dit pakket binnen mijn project en wordt dit pakket gebruikt totdat ik ermee klaar ben. Eslint wordt dan niet "mee verzonden". Vergelijkbaar als Nodemon. Beiden zijn devDependencies.
 Verder om eslint p5js goed te keuren heb ik de package gedownload om mijn eslint te extenden. Hiervoor gebruikte ik:
+
 `$ npm install --save-dev eslint-config-p5js`
 
 En bij het bestand wat eslint heeft aangemaakt moest ik bij extends de volgende code toevoegen:
+
 `{
     "extends": [
         "p5js"
