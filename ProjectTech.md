@@ -48,6 +48,25 @@ Mijn concept is een app voor gamers die dezelfde interesse hebben in een specifi
 
 ## Week2
 
+### Docs
+
+In week 2 zijn we aan de slag gegaan met markdown. Dit wordt altijd gebruikt om de readMe te schrijven voor je github repository. 
+Hiervoor hebben we gekeken naar het filmpje van [Wes Bos](https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3) om markdown beter te begrijpen. Klik [hier](https://github.com/Timmhart/Tech3bv2) om mijn readMe bestand te bekijken.
+
+### Git it
+
+Allereerst heb ik de git tutorial gemaakt van [Katacoda's interactive tutorial](https://www.katacoda.com/courses/git). Hier worden alle belangrijke commands uitgelegd d.m.v. een aantrekkelijke live tutorial. 
+Verder hebben we gekeken naar een repository van [hemanth](https://github.com/git-tips/tips) waar veel tips en tricks op staan voor git.
+Als laatste hebben we het artikel van [Chris Beams](https://chris.beams.io/posts/git-commit/) gelezen. In dit artikel staan bijna alle commands met voorbeelden uitgelegd. 
+Belangrijk met het committen van je werk is dat je een uitleg erbij geeft van wat je hebt aangepast of verwijderd. dit doe je in drie stappen:
+1. `$ git add .`
+2. `$ git commit -m "(hier vul je in wat je hebt veranderd.)"`
+3. `$ git push`
+
+### Building
+
+Met deze opdracht gaan we verder aan het project. De bedoeling is om je wireframes om te zetten in statische HTML bestanden en om deze te verfraaien met CSS code. 
+
 ## Week3
 
 ### Local
@@ -80,5 +99,6 @@ En bij het bestand wat eslint heeft aangemaakt moest ik bij extends de volgende 
 Hierdoor herkent eslint p5js code.
 Als formatter heb ik js.beautify geinstalleerd binnen VSCode. Om beautify te gebruiken binnen VSCode kan ik de shortcut Shift + Option + F gebruiken.
 
+## Week4
 
 
