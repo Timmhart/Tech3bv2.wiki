@@ -1,0 +1,5 @@
+![Inlog scherm schets](https://github.com/Timmhart/Tech3bv2/blob/main/images/inlog.png) 
+![Home](https://github.com/Timmhart/Tech3bv2/blob/main/images/home.png)
+![liked](https://github.com/Timmhart/Tech3bv2/blob/main/images/liked.png)
+![eliminated](https://github.com/Timmhart/Tech3bv2/blob/main/images/eliminated.png)
+![Squad up](https://github.com/Timmhart/Tech3bv2/blob/main/images/squad.png)
