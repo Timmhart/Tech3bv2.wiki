@@ -1,5 +1,5 @@
 ## :floppy_disk: **Feature**
-* [The Concept](https://github.com/Timmhart/Tech3bv2/wiki/Concept)
+* [Het Concept](https://github.com/Timmhart/Tech3bv2/wiki/Concept)
 * [Job stories](https://github.com/Timmhart/Tech3bv2/wiki/Job-stories)
 * [Requirements List](https://github.com/Timmhart/Tech3bv2/wiki/Requirements-list)
 * [Wireframes](https://github.com/Timmhart/Tech3bv2/wiki/Wireframes)
