@@ -1,4 +1,4 @@
-## :floppy_disk: **Matching-app Feature**
+## :floppy_disk: **Feature**
 * [The Concept](https://github.com/MichaelChorak/matching-app/wiki/Concept)
 * [Job stories](https://github.com/MichaelChorak/matching-app/wiki/Job-stories)
 * [Requirements List](https://github.com/MichaelChorak/matching-app/wiki/Requirements-List)
