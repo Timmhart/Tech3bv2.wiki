@@ -1,1 +1,3 @@
 Mijn concept is een app voor gamers die dezelfde interesse hebben in een specifieke game (Warzone) om zo later samen te kunnen spelen. Gebruikers die gelijkmatige spelers willen vinden om samen te spelen, dienen eerst hun eigen k/d, wins & avg score in te vullen om hierna een overview te krijgen van gelijkmatige spelers. Hierna kunnen zij elkaar toevoegen op Activision om samen te spelen via elk platform.
+
+Gebruikers kunnen hun eigen kd, wins en score uploaden om vervolgens een match te vinden om samen te spelen. Via de detailpagina van de spelers kunnen ze het activision account bekijken.
