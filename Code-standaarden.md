@@ -26,9 +26,14 @@ Als linter gebruik ik de NPM package: ESlinter. Ik gebruik deze omdat je gemakke
 
 De rules die ik heb toegevoegd om mijn code op fouten te bekijken zijn: 
         "semi": ["error", "always"],
+
         "quotes": ["error", "double"],
+
         "camelcase": ["error", { "properties": "always" }],
+
         "block-spacing": ["error", "always"],
+
         "comma-spacing": ["error", { "before": false, "after": true }],
+
         "no-mixed-spaces-and-tabs": ["error", "smart-tabs"]
     }
