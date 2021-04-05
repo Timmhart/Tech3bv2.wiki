@@ -5,7 +5,7 @@
 * [Wireframes](https://github.com/Timmhart/Tech3bv2/wiki/Wireframes)
 
 ### :handshake: **Conventions**
-* [Code Standards](https://github.com/Timmhart/Tech3bv2/wiki/Code-standaarden)
+* [Code Standaarden](https://github.com/Timmhart/Tech3bv2/wiki/Code-standaarden)
 
 ### Technology
 * [NPM packages](https://github.com/Timmhart/Tech3bv2/wiki/NPM-packages)
