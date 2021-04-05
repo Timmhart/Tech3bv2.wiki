@@ -1,14 +1,11 @@
 ## :floppy_disk: **Feature**
-* [The Concept](https://github.com/MichaelChorak/matching-app/wiki/Concept)
-* [Job stories](https://github.com/MichaelChorak/matching-app/wiki/Job-stories)
-* [Requirements List](https://github.com/MichaelChorak/matching-app/wiki/Requirements-List)
-* [Wireframes](https://github.com/MichaelChorak/matching-app/wiki/Wireframes)
+* [The Concept](https://github.com/Timmhart/Tech3bv2/wiki/Concept)
+* [Job stories](https://github.com/Timmhart/Tech3bv2/wiki/Job-stories)
+* [Requirements List](https://github.com/Timmhart/Tech3bv2/wiki/Requirements-list)
+* [Wireframes](https://github.com/Timmhart/Tech3bv2/wiki/Wireframes)
 
 ### :handshake: **Conventions**
-* [Code Standards](https://github.com/MichaelChorak/matching-app/wiki/Code-Standards)
-* [Git Strategy](https://github.com/MichaelChorak/matching-app/wiki/Git-Strategy)
+* [Code Standards](https://github.com/Timmhart/Tech3bv2/wiki/Code-standaarden)
 
 ### Technology
-* [NPM packages](https://github.com/MichaelChorak/matching-app/wiki/NPM-Packages)
-* [Databases](https://github.com/MichaelChorak/matching-app/wiki/Databases)
-* [Templating](https://github.com/MichaelChorak/matching-app/wiki/Templating)
+* [NPM packages](https://github.com/Timmhart/Tech3bv2/wiki/NPM-packages)
