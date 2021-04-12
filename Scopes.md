@@ -15,7 +15,7 @@ var locales = {
       };
 
       paris();
-    }; ```
+    };
 
     france();
   }
