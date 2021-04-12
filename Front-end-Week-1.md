@@ -44,3 +44,10 @@ console.log(typeof doh.toUpperCase);
 console.log(doh.toUpperCase());
 // → DOH`
 In bovenstaand voorbeeld zie je dat .toUpperCase gebruikt wordt, hier zie je in de console dat de waarde van doh met grote letters wordt beschreven. Dit kan ook andersom met .toLowerCase.
+
+# Chapter 14: The Document Object Model
+Als je een web pagina opent in je browser dan pakt de browser de HTML en parsed deze. Het tekent als het ware de pagina op het scherm met de gegeven HTML. HTML structuren bestaan uit tags. Deze open en sluit je vervolgens weer. Er zijn veel tags die verschillende dingen doen. Deze structuur noem je de DOM (Document Object Model). Deze kan je op verschillende manier manipuleren met o.a. JavaScript.
+
+Een tree is opgebouwd uit verschillende nodes en deze nodes kunnen refereren naar andere nodes (children) die weer hun eigen children kunnen hebben a.k.a. nesting... Elke datastructuur die een tree wordt genoemd heeft een root. In de DOM is de document.documentElement de root.
+
+De DOM kan gemanipuleerd worden door o.a. JavaScript, hiermee kan je de verschillende nodes (tags) aanspreken die zich in de DOM bevinden. Met CSS kan je het gehele document stylen...
