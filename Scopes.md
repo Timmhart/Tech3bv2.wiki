@@ -23,6 +23,7 @@ var locales = {
 
 locales.europe();```
 
+
 ```javascript
 function testScope(n) {
   if (true) {
