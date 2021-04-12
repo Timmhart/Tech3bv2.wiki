@@ -25,3 +25,5 @@ dog.talk()
 
 Zodra je een functie aanroept met een :, dan refereert 'this' naar het gene wat aan de linker kant van de ':' staat. In dit geval dus 'praten'.
 `.this` wordt dus gebruikt om het object te definiëren die te maken heeft met de huidige functie waar het in wordt gebruikt.
+
+Bron: [medium.com](https://medium.com/swlh/understanding-context-in-js-eceb5ef1fa75)
