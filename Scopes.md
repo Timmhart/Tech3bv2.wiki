@@ -20,4 +20,4 @@ Een variable die gedeclareerd wordt buiten de functie wordt gezien als een globa
   }
 };
 
-locales.europe();
+locales.europe();`
