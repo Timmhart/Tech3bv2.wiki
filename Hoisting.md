@@ -2,8 +2,8 @@
 
 
 In JavaScript kan een variabele worden gedeclareerd nadat deze is gebruikt.
-Met andere woorden; een variabele kan worden gebruikt voordat deze is gedeclareerd.
-Voorbeeld 1 geeft hetzelfde resultaat als Voorbeeld 2:
+Met andere woorden, een variabele kan worden gebruikt voordat deze is gedeclareerd.
+Voorbeeld 1 geeft hetzelfde resultaat als voorbeeld 2:
 
 Voorbeeld 1:
 
