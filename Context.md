@@ -11,7 +11,7 @@ newScope() => {
 }
 ```
 
-'this' refereert naar het object dat de huidige functies aanroept. Dit kan lastig zijn, maar om het makkelijker te maken is het handig om te onthouden in welke scope je werkt, zodat je weet met welke objecten je werkt.
+`.this` refereert naar het object dat de huidige functies aanroept. Dit kan lastig zijn, maar om het makkelijker te maken is het handig om te onthouden in welke scope je werkt, zodat je weet met welke objecten je werkt.
 
 ```javascript
 let dog = {
@@ -24,4 +24,4 @@ dog.talk()
 ```
 
 Zodra je een functie aanroept met een :, dan refereert 'this' naar het gene wat aan de linker kant van de ':' staat. In dit geval dus 'praten'.
-'this' wordt dus gebruikt om het object te definiëren die te maken heeft met de huidige functie waar het in wordt gebruikt.
+`.this` wordt dus gebruikt om het object te definiëren die te maken heeft met de huidige functie waar het in wordt gebruikt.
