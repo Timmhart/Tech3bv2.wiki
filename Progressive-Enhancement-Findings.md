@@ -17,6 +17,11 @@ Door het gebruik van de basisversie verbeterd de toegankelijkheid en is de websi
 
 Het tegenovergestelde van Progressive enhancement is graceful degradation. Graceful degradation gaat er vanuit dat gebruikers voor een goed werkende website hun software maar moeten updaten. Iets dat niet altijd mogelijk is. Bij progressive enhancement is een volledig product voor alle gebruikers juist het vertrekpunt.
 
+Onderstaand een voorbeeld van PE. Op het eerste plaatje zie je dat de navigatie zonder javascript & stylesheets onder de header komt te staan en nog steeds mogelijk is om te gebruiken.
+Op de andere twee plaatjes zie je dat PE wordt toegevoegd wanneer javascript en stylesheets beschikbaar zijn dat een werkend hamburger menu naast de header staat.
+
+
+
 ## Bronnen
 
 [Online Marketing Agency](https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/) 
