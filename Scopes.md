@@ -22,3 +22,15 @@ var locales = {
 };
 
 locales.europe();```
+
+```javascript
+function testScope(n) {
+  if (true) {
+    const greeting = 'Hello';
+    let name = n;
+    console.log(greeting + " " + name); // output: Hello [name]
+  }
+  console.log(greeting + " " + name); // output: ReferenceError: greeting is not defined
+}
+
+testScope('David');```
