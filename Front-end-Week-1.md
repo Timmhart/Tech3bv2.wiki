@@ -8,9 +8,9 @@ Een Transmission Control Protocol zorgt ervoor dat de ene computer pas begint me
 
 Elk document op het web is een URL (Uniform Resource Locator). Het eerste deel van een URL gebruikt het HTTP protocol, of als je een encrypted http heb dan is het https:// en daarna komt het document.
 
-In de HTML kan je scripts aangeroepen met de <script> tag. Hier kan je en src in zetten en het zo koppelen met een javascript file.
+In de HTML kan je scripts aangeroepen met de `<script>` tag. Hier kan je en src in zetten en het zo koppelen met een javascript file.
 
-De button tag die je in de HTML kan zetten heeft ook een onclick attribute. Zo kan je instellen dat er wat gebeurd als je op die button klinkt. Dit kan er zo uit zien: onclick=”alert(‘’);
+De button tag die je in de HTML kan zetten heeft ook een onclick attribute. Zo kan je instellen dat er wat gebeurd als je op die button klinkt. Dit kan er zo uit zien: `onclick=”alert(‘’);`
 
 Het kan soms ook gevaarlijk voor je machine zijn om door het internet te browsen. Daarom hebben de browser een limiet aan javascript gehangen.
 
