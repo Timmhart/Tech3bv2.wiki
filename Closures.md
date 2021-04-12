@@ -1,8 +1,8 @@
 ## Closures
 
-A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function’s scope from an inner function. In JavaScript, closures are created every time a function is created, at function creation time.
-
 Een _closure_ is de combinatie van een _function_ die is gebundeld (enclosed) met verwijzingen naar de omringende toestand (the lexical environment). Met andere woorden, een _closure_ geeft toegang tot de reikwijdte van een uiterlijke _function_ vanuit een innerlijke _function_. In JavaScript worden _closures_ gemaakt elke keer dat een _function_ wordt gemaakt, tijdens het maken van een _function_.
+
+Binnen een function kunnen dus meerdere functions aangemaakt worden en aangeroepen.
 
 ```javascript
 function init() {
