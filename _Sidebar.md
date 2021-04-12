@@ -1,4 +1,9 @@
 ## :page_facing_up: **Research**
+* [Chapter 4, 13, 14](https://github.com/Timmhart/Tech3bv2/wiki/Front-end-Week-1)
+* [Chapter 15 & 18](https://github.com/Timmhart/Tech3bv2/wiki/Front-end-Week-2)
+* [Chapter 5](https://github.com/Timmhart/Tech3bv2/wiki/Front-end-Week-3])
+* [Progressive Enhancement](https://github.com/Timmhart/Tech3bv2/wiki/Progressive-Enhancement-Findings)
+
 ## :floppy_disk: **Feature**
 * [Het Concept](https://github.com/Timmhart/Tech3bv2/wiki/Concept)
 * [Job stories](https://github.com/Timmhart/Tech3bv2/wiki/Job-stories)
@@ -8,5 +13,8 @@
 ### :handshake: **Conventions**
 * [Code Standaarden](https://github.com/Timmhart/Tech3bv2/wiki/Code-standaarden)
 
-### Technology
+### :iphone: Technology
 * [NPM packages](https://github.com/Timmhart/Tech3bv2/wiki/NPM-packages)
+
+### :computer: Front-End
+* [Scopes](https://github.com/Timmhart/Tech3bv2/wiki/Scopes)
