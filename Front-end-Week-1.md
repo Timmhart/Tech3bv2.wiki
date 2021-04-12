@@ -2,7 +2,7 @@
 
 Computers communiceren door bits naar elkaar te sturen en beide computers moeten weten wat die bits betekenen. Een netwerk protocol beschrijft een stijl van communicatie, bijvoorbeeld voor het verzenden en ontvangen van emails en het sharen van files.
 
-HTTP (Hypertext Transfer Protocol) is om bijvoorbeeld stukken informatie op te nemen zoals websites en foto’s. Het oproepen kan er zo uitzien: GET /index.html HTTP/1.1.
+HTTP (Hypertext Transfer Protocol) is om bijvoorbeeld stukken informatie op te nemen zoals websites en foto’s. Het oproepen kan er zo uitzien: `GET /index.html HTTP/1.1`.
 
 Een Transmission Control Protocol zorgt ervoor dat de ene computer pas begint met luisteren als de andere computer wilt gaan praten en andersom. Om te kunnen luisteren naar verschillende computers zijn er ports. Deze nummers zijn gekoppeld zodat er geluisterd kan worden naar meerdere machines.
 
