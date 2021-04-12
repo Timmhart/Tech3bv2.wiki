@@ -10,3 +10,15 @@ newScope() => {
  const dier =  'hond';
 }
 ```
+
+'this' refereert naar het object dat de huidige functies aanroept. Dit kan lastig zijn, maar om het makkelijker te maken is het handig om te onthouden in welke scope je werkt, zodat je weet met welke objecten je werkt.
+
+```javascript
+let dog = {
+ sound: ‘woof’
+ talk: function() {
+ console.log(this.sound)
+ }
+}
+dog.talk()
+```
