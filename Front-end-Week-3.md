@@ -1,4 +1,4 @@
-# Chapter 4: Higher Order functions
+# Chapter 5: Higher Order functions
 Een te groot programma (script) is niet handig om te hebben. Het kan langer gaan laden, sneller kapot gaan zonder dat je snel erachter kan komen wat er nou fout is van je 1000+ regels code en het is veel minder overzichtelijk voor de programmeur die er aan werkt en vooral voor de andere programmeurs.
 
 Abstracting repetition
