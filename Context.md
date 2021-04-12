@@ -7,6 +7,6 @@ Zodra je je _script_ start wordt er automatisch direct een JavaScript object gem
 
 newScope() => {
 //eigen scope
- const  =  10;
+ const dier =  'hond';
 }
 ```
