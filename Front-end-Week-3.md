@@ -9,12 +9,14 @@ Abstracting repetition in de vorm van nummers
     console.log(i);
   }
 }`
+
 maar met repeat kan je ook een soort for loop maken
 
 `let labels = [];
 repeat(5, i => {
   labels.push(`Unit ${i + 1}`);
 });
+
 console.log(labels);
 // → ["Unit 1", "Unit 2", "Unit 3", "Unit 4", "Unit 5"]`
 
