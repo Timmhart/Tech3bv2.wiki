@@ -4,7 +4,7 @@ Een scope van een variabel wordt bepaald door de locatie van de variabel. JavaSc
 
 Een variable die gedeclareerd wordt buiten de functie wordt gezien als een globale scope en deze is overal toegankelijk. Elke functie heeft zijn eigen scope, dus als je in een bepaalde functie een variabele zou declareren dat zou betekenen dat het een Local scope variabel is.
 
-`var locales = {
+```var locales = {
   europe: function() {          // The Europe continent's local scope
     var myFriend = "Monique";
 
@@ -14,7 +14,7 @@ Een variable die gedeclareerd wordt buiten de functie wordt gezien als een globa
       };
 
       paris();
-    };`
+    };```
 
     france();
   }
