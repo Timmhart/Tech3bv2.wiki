@@ -1,4 +1,4 @@
-# Chapter 15: Handling events
+# Chapter 15 & 18
 ### Event handlers
 
 Natuurlijk moet het onthouden om naar de wachtrij te kijken, omdat elke tijd tussen het indrukken van de toets en het programma dat de gebeurtenis opmerkt, ervoor zorgt dat de software niet meer reageert. Deze benadering wordt ook wel polling genoemd. De meeste programmeurs vermijden het liever.
