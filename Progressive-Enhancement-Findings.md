@@ -20,7 +20,7 @@ Het tegenovergestelde van Progressive enhancement is graceful degradation. Grace
 Onderstaand een voorbeeld van PE. Op het eerste plaatje zie je dat de navigatie zonder javascript & stylesheets onder de header komt te staan en nog steeds mogelijk is om te gebruiken.
 Op de andere twee plaatjes zie je dat PE wordt toegevoegd wanneer javascript en stylesheets beschikbaar zijn dat een werkend hamburger menu naast de header staat.
 
-![Example PE off](https://github.com/Timmhart/Tech3bv2/blob/main/images/jsuit.png)
+![Example PE off](https://github.com/Timmhart/Tech3bv2/blob/main/images/jsuit-.png)
 ![Example PE on](https://github.com/Timmhart/Tech3bv2/blob/main/images/jsaan1.png)
 ![Example PE on](https://github.com/Timmhart/Tech3bv2/blob/main/images/jsaan.png)
 
