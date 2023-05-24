@@ -1,8 +1,7 @@
 ## :page_facing_up: **Research**
 * [Best, good and bad practises](https://github.com/Timmhart/Tech3bv2/wiki/Best,-good-and-bad-practises)
 * [GIT strategie](https://github.com/Timmhart/Tech3bv2/wiki/GIT)
-* [Chapter 5](https://github.com/Timmhart/Tech3bv2/wiki/Front-end-Week-3)
-* [Progressive Enhancement](https://github.com/Timmhart/Tech3bv2/wiki/Progressive-Enhancement-Findings)
+* [NPM packages](https://github.com/Timmhart/Tech3bv2/wiki/NPM-packages)
 
 ## :floppy_disk: **Feature**
 * [Het Concept](https://github.com/Timmhart/Tech3bv2/wiki/Concept)
@@ -12,9 +11,6 @@
 
 ### :handshake: **Conventions**
 * [Code Standaarden](https://github.com/Timmhart/Tech3bv2/wiki/Code-standaarden)
-
-### :iphone: Technology
-* [NPM packages](https://github.com/Timmhart/Tech3bv2/wiki/NPM-packages)
 
 ### :computer: Front-End
 * [Scopes](https://github.com/Timmhart/Tech3bv2/wiki/Scopes)
