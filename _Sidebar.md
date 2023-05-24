@@ -1,7 +1,7 @@
 ## :page_facing_up: **Research**
 * [Best, good and bad practises](https://github.com/Timmhart/Tech3bv2/wiki/Best,-good-and-bad-practises)
 * [GIT strategie](https://github.com/Timmhart/Tech3bv2/wiki/GIT)
-* [Chapter 5](https://github.com/Timmhart/Tech3bv2/wiki/Front-end-Week-3])
+* [Chapter 5](https://github.com/Timmhart/Tech3bv2/wiki/Front-end-Week-3)
 * [Progressive Enhancement](https://github.com/Timmhart/Tech3bv2/wiki/Progressive-Enhancement-Findings)
 
 ## :floppy_disk: **Feature**
