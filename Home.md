@@ -1,9 +1,8 @@
-Welcome to the Warzone Gaming wiki!
+Welkom bij de Warzone Gaming wiki!
 
-In this wiki you can read about all of the things that we used and did to bring **Warzone Gaming** to life.  
-Make sure you browse through the wiki.  
-If you have any questions feel free to leave them by sending in an issue.
-
+In deze wiki kun je lezen over alle dingen die we hebben gebruikt en gedaan om Warzone Gaming tot leven te brengen.
+Zorg ervoor dat je door de wiki bladert.
+Als u vragen heeft, kunt u deze achterlaten door een issue in te sturen.
 
 ### Enjoy!
 
