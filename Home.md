@@ -1,14 +1,14 @@
-# Welkom bij de Warzone Gaming wiki!
+# Welkom bij de Matching App project Warzone wiki!
 
 Welkom bij de officiële wiki van Warzone Gaming! Deze wiki is gewijd aan het delen van informatie over de applicatie die is ontwikkeld om gamers te helpen gelijkgestemde spelers te vinden om samen Warzone te spelen. Hier vind je gedetailleerde documentatie en artikelen over het concept, de ontwikkeling en de benodigde tools en technologieën.
 
-## Over Warzone Gaming
+## Over Matching App project Warzone
 
-Warzone Gaming is een applicatie die is ontworpen om gamers te helpen andere gelijkgestemde spelers te vinden om samen Warzone te spelen. De app stelt gebruikers in staat om hun eigen prestatiegegevens in te voeren en vervolgens een overzicht te krijgen van andere spelers met vergelijkbare vaardigheden. Het doel is om een platform te bieden waar gamers elkaar kunnen vinden en verbinden voor spannende speelsessies.
+Matching App project Warzone is een applicatie die is ontworpen om gamers te helpen andere gelijkgestemde spelers te vinden om samen Warzone te spelen. De app stelt gebruikers in staat om hun eigen prestatiegegevens in te voeren en vervolgens een overzicht te krijgen van andere spelers met vergelijkbare vaardigheden. Het doel is om een platform te bieden waar gamers elkaar kunnen vinden en verbinden voor spannende speelsessies.
 
 ## Inhoud van deze wiki
 
-Deze wiki bevat een schat aan informatie over het ontwikkelproces van de Warzone Gaming-app. Hier vind je onder andere:
+Deze wiki bevat een schat aan informatie over het ontwikkelproces van de Matching App project Warzone-app. Hier vind je onder andere:
 
 - Het concept: Leer meer over het oorspronkelijke idee en de visie achter de applicatie.
 
